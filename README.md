@@ -1,28 +1,25 @@
-# Data Structures & Algorithms in C
+# Data Structures & Algorithms in C++
 
-A structured collection of Data Structures and Algorithms implemented in C, focused on building strong programming fundamentals and problem-solving skills.
+A structured collection of Data Structures and Algorithms implemented in C++, focused on strengthening programming fundamentals and problem-solving skills.
 
 ## Objectives
-- Strengthen problem-solving abilities
+- Build strong C++ programming fundamentals
 - Understand core data structures and algorithms
 - Implement concepts through practical coding
-- Maintain consistent learning and progress
+- Improve problem-solving skills
 
 ## Topics Covered
-- C Programming Fundamentals
+- C++ Fundamentals
 - Arrays and Strings
 - Searching and Sorting
+- Recursion
 - Linked Lists
 - Stacks and Queues
 - Trees and Graphs
-- Recursion
+- Dynamic Programming
+
+## Language
+- C++
 
 ## Repository Structure
 Each topic is organized into separate directories containing implementations and practice problems.
-
-## Language
-- C
-
----
-
-*This repository documents my journey of learning and implementing DSA through consistent practice.*
